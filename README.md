@@ -9,11 +9,11 @@
 
 Este repositorio aloja el código fuente del portafolio profesional de **Leonel**, diseñado para exhibir competencias avanzadas en administración de sistemas, fortificación de infraestructuras y desarrollo de soluciones de seguridad defensiva (Blue Teaming).
 
-🌐 **Deploy en Vivo:** [Visitar Web](https://leonelcoello.github.io/Web-TA05-Leonel/index.html)
+ **Deploy en Vivo:** [Visitar Web](https://leonelcoello.github.io/Web-TA05-Leonel/index.html)
 
 ---
 
-## 📑 Tabla de Contenidos
+##  Tabla de Contenidos
 
 1. [Descripción General](#-descripción-general)
 2. [Áreas de Expertise](#-áreas-de-expertise)
@@ -25,7 +25,7 @@ Este repositorio aloja el código fuente del portafolio profesional de **Leonel*
 
 ---
 
-## 📖 Descripción General
+##  Descripción General
 
 El proyecto **Web-TA05-Leonel** sirve como punto centralizado para la demostración de habilidades técnicas. No es solo una carta de presentación, sino una plataforma para documentar metodologías de trabajo en entornos de **Sistemas Operativos (Linux/Windows)** y **SecOps**.
 
@@ -33,17 +33,17 @@ El sitio ha sido construido siguiendo principios de diseño responsivo y semánt
 
 ---
 
-## 🚀 Áreas de Expertise
+##  Áreas de Expertise
 
 La web detalla mi experiencia en dos pilares fundamentales:
 
-### 🔐 Ciberseguridad (SecOps)
+###  Ciberseguridad (SecOps)
 Enfoque en la defensa proactiva y reactiva de sistemas empresariales.
 * **Gestión de Incidentes:** Protocolos de respuesta ante amenazas.
 * **Análisis de Vulnerabilidades:** Identificación y mitigación de CVEs.
 * **Inteligencia de Amenazas:** Uso de herramientas analíticas para prever ataques.
 
-### 🖥️ Administración de Sistemas (SysAdmin)
+###  Administración de Sistemas (SysAdmin)
 Gestión integral del ciclo de vida de la infraestructura IT.
 * **Optimización de Servidores:** Ajuste de rendimiento y hardening.
 * **Infraestructuras Críticas:** Mantenimiento de la continuidad del negocio.
@@ -51,7 +51,7 @@ Gestión integral del ciclo de vida de la infraestructura IT.
 
 ---
 
-## 💡 Proyectos Destacados
+##  Proyectos Destacados
 
 Dentro del portafolio se documentan implementaciones técnicas de alto nivel:
 
@@ -78,7 +78,7 @@ Tecnologías que manejo y presento a través de este proyecto:
 
 ---
 
-## 📂 Estructura del Repositorio
+##  Estructura del Repositorio
 
 A continuación se detalla la organización de los ficheros fuente:
 
