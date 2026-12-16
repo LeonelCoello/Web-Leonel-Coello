@@ -9,7 +9,7 @@
 
 Este repositorio aloja el código fuente del portafolio profesional de **Leonel**, diseñado para exhibir competencias avanzadas en administración de sistemas, fortificación de infraestructuras y desarrollo de soluciones de seguridad defensiva (Blue Teaming).
 
- **Deploy en Vivo:** [Visitar Web](https://leonelcoello.github.io/Web-TA05-Leonel/index.html)
+ **Deploy en Vivo:** [Visitar Web](https://leonelcoello.github.io/Web-Leonel-Coello/index.html)
 
 ---
 
