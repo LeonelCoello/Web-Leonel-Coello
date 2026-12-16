@@ -1,4 +1,4 @@
-# 🛡️ Portafolio Profesional: SysAdmin & Ciberseguridad
+#  Portafolio Profesional: SysAdmin & Ciberseguridad
 
 ![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)
 ![Build](https://img.shields.io/badge/Build-HTML5%20%2F%20CSS3-orange?style=flat-square)
